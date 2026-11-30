@@ -4,7 +4,7 @@ https://qiita.com/sori883
 # 執筆するには
 ファイルを作成する
 ```
-pnpm new
+bun run new
 ```
 
 ファイルの以下を変更する
