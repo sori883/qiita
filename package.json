@@ -22,7 +22,7 @@
     "@qiita/qiita-cli": "^1.8.0"
   },
   "devDependencies": {
-    "textlint": "^15.5.4",
+    "textlint": "^16.1.4",
     "textlint-rule-ja-no-redundant-expression": "^4.0.2",
     "textlint-rule-ja-unnatural-alphabet": "^2.0.1",
     "textlint-rule-no-doubled-joshi": "^5.1.1",
