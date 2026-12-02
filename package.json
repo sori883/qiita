@@ -19,7 +19,7 @@
   "license": "ISC",
   "packageManager": "bun@1.4.5",
   "dependencies": {
-    "@qiita/qiita-cli": "^1.8.0"
+    "@qiita/qiita-cli": "^1.13.0"
   },
   "devDependencies": {
     "textlint": "^15.5.4",
