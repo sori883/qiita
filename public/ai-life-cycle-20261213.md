@@ -58,7 +58,7 @@ https://claude.ai/directory/linear
 また、LinearにはCycleという週単位のサイクルでIssueを管理する機能があるので、小目標は大体1週間単位でIssue化することが多いです。  
 小目標の分解方法としては、優先度の高い（orやりたい）目標をClaude Codeに伝えて区切りの良い単位で1〜2日で終わる作業感でIssue化してと頼んでいます。  
 
-![ai-life-cycle-issue.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/315113/512ff54a-b68f-4649-8c60-0b383880da95.png)  
+![ai-life-cycle-issue.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/315113/d29e6e42-9f96-46d2-bd51-b49fb546a497.png)
 
 ## TodoistとClaude Codeでタスクを管理する
 Linearで設定した小目標を、1日単位のタスクに分解してTodoistに毎朝登録して貰っています。  
