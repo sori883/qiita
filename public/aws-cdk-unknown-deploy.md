@@ -12,6 +12,8 @@ id: 680bf1dfc26c69a9afc5
 organization_url_name: ap-com
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 こんにちは。  
 AWS CDKを書き続けている[@sori883](https://x.com/sori883)です。  
