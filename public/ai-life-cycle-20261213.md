@@ -9,8 +9,8 @@ updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
-posting_campaign_uuid: null
+ignorePublish: false
+posting_campaign_uuid: ap-com
 agreed_posting_campaign_term: false
 ---
 
