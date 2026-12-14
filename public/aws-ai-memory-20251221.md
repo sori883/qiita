@@ -12,6 +12,8 @@ id: a8f022877911966f0300
 organization_url_name: ap-com
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 こんにちは〜。  
 [@sori883](https://x.com/sori883)です。  
