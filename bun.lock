@@ -5,7 +5,7 @@
     "": {
       "name": "qiita",
       "dependencies": {
-        "@qiita/qiita-cli": "^1.8.0",
+        "@qiita/qiita-cli": "^1.13.0",
       },
       "devDependencies": {
         "textlint": "^15.5.4",
