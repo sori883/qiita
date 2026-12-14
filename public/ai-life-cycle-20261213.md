@@ -5,8 +5,8 @@ tags:
   - AI
   - ClaudeCode
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-15T01:43:18+09:00'
+id: 3c529abf24c985f180fe
 organization_url_name: ap-com
 slide: false
 ignorePublish: false
